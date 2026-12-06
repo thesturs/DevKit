@@ -1,0 +1,6 @@
+{
+  "name": "WP BulkCraft — WordPress Bulk Plugin Installer Studio",
+  "description": "Build, customize, and test a WordPress bulk plugin installer that installs multiple plugins at once from uploaded lists or WordPress.org favorites, and export a ready-to-install WordPress plugin ZIP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
